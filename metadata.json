@@ -1,0 +1,5 @@
+{
+  "name": "AKANE",
+  "description": "An offline-first wealth management report generator for SCPI and Private Equity investments, featuring dynamic fee calculations, editable comments, and high-quality DOCX/PDF export with custom template support.",
+  "requestFramePermissions": []
+}
